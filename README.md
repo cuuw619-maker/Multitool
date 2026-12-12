@@ -14,4 +14,4 @@
 
 Статический проект на HTML/CSS/JS, без backend и платных API-ключей. Погода, геокодирование и карта требуют интернета. Геолокация работает через HTTPS/localhost. Если провайдер карты блокируется, введи координаты вручную или открой OpenStreetMap.
 
-https://cuuw619-maker.github.io/Test/
+https://cuuw619-maker.github.io/Mooltitool/
